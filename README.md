@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://blinkinglights.co.uk"><img src="https://img.shields.io/badge/PORTFOLIO-blinkinglights.co.uk-07090C?style=flat-square&labelColor=07090C&color=00F0FF&logoColor=00F0FF" alt="Portfolio" /></a>
   <a href="https://modrinth.com/user/dqrmy"><img src="https://img.shields.io/badge/MODRINTH-dqrmy-07090C?style=flat-square&labelColor=07090C&color=4BFF63&logo=modrinth&logoColor=4BFF63" alt="Modrinth" /></a>
+  <a href="https://tiktok.com/@dormywithaq"><img src="https://img.shields.io/badge/TIKTOK-@dormywithaq-07090C?style=flat-square&labelColor=07090C&color=FF2A9D&logo=tiktok&logoColor=FF2A9D" alt="TikTok" /></a>
+  <a href="https://instagram.com/dqrmy"><img src="https://img.shields.io/badge/INSTAGRAM-@dqrmy-07090C?style=flat-square&labelColor=07090C&color=E8EEF2&logo=instagram&logoColor=E8EEF2" alt="Instagram" /></a>
 </p>
 
 ---
