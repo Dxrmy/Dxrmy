@@ -19,8 +19,8 @@ I do all of this purely as a hobby! Because of that, I have quite a few unfinish
 
 ### GitHub Stats
 <p align="left">
-  <img height="165" src="https://gh-readme-stats.vercel.app/api?username=Dxrmy&show_icons=true&theme=tokyonight" alt="Dormy's GitHub Stats" />
-  <img height="165" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=Dxrmy&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img height="165" src="https://gh-readme-stats.vercel.app/api?username=dqrmy&show_icons=true&theme=tokyonight" alt="Dormy's GitHub Stats" />
+  <img height="165" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=dqrmy&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
